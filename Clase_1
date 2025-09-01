@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dragon Ball</title>
+    <link rel="icon" href="./imagenes/Goku.ico">
+</head>
+<body>
+    <header> <img src="./images/Dragon.jpg" alt="">
+        <nav>
+            <ul></ul>
+                <a href="">Inicio</a>
+                <a href="">Articulos</a>
+                <a href="">Imagenes</a>
+                <a href="">Sobre Nosotros</a>
+                <a href="">Contacto</a>
+
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1> Dragon Ball</h1>
+        <section>
+            <h2>Un gran exito años 1989</h2>
+            <article>
+                <h3> una serie para disfrutar en familia</h3>
+                <h4>tiene 291 capitulos uno mejor que el otro</h4>
+                <p>La serie es la continuación de Dragon Ball y narra la historia de Son Goku y sus compañeros defendiendo la Tierra contra villanos, así como la madurez de su hijo, Gohan. 
+Se emitió en 1989-1996 y es una de las series más influyentes en la expansión de la cultura manga/anime a nivel mundial. 
+</p>
+                <img src="./imagenes/super dragon ball z.png" alt="">
+            
+            </article>
+            <article>
+                <h3>una leyenda en el ambito del manga y anime</h3>
+                <h4>Reconocida mundialmente y un fanatismo de chicos y adultos por toda la colección de Dragon Ball </h4>
+                <img src="./imagenes/images (3).jpg" alt="">
+            
+
+            </article>
+        </section>
+    </main>
+    <footer>
+    </footer>
+    
+</body>
+</html>
